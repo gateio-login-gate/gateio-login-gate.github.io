@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gateio-login-gate.github.io/sitemap.xml
